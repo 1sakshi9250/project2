@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Tag</title>
+</head>
+<body>
+    <form action="save.html" method="get" enctype="multipart/form-data">
+        <fieldset>
+            <legend>Personal Details </legend>
+            <br>
+            <label>Name :-</label>
+            <input type="text" placeholder="enter your name"><br><br>
+            <label>Phone NO. :-</label>
+            <input type="number"><br><br>
+            <label>Email :-</label>
+            <input type="email" placeholder="Emter your email.."><br><br>
+            <label>Date of birth :-</label>
+            <input type="date"><br><br>
+            <label>Gender :-</label>
+            <input type="radio"><b>Female</b>
+            <input type="radio"><b>Male</b><br><br>
+            <label>Photo :-</label>
+            <input type="file" ><br><br>
+        </fieldset>
+        <fieldset>
+            <legend> Addresss & course & Login & button </legend>
+            <br>
+            <label>State</label>
+            <select>
+                <option>choose</option>
+                <option>Maharashtra</option>
+                <option>Tamilnadhu</option>
+                <option>himachapradesh</option>
+                <option>Gujarat</option>
+            </select><br><br>
+            <label>Username :-</label>
+            <input type="text"><br><br>
+            <label>Password :-</label>
+            <input type="password" placeholder="text@$number" pattern="text@$number"><br><br>
+            <label>Address :-</label>
+            <textarea></textarea><br><br>
+            <label>pincode :-</label>
+            <input type="number" min="111111" max="999999" required><br><br>
+            <label>Subject :-</label>
+            <input type="checkbox"><b>HTML</b>
+            <input type="checkbox"><b>CSS</b>
+            <input type="checkbox"><b>SQL</b>
+            <input type="checkbox"><b>JAVASCRIPT</b>
+            <br><br>
+            <input type="reset">   
+            <input type="submit"><br><br>
+            <button type="reset">Empty</button>
+            <button type="submit">Save</button>
+            <br><br>
+        </fieldset>
+    </form>
+    
+</body>
+</html>
